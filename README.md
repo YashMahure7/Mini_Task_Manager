@@ -132,6 +132,8 @@ Before assessment, run this manual checklist with MongoDB and both servers runni
 
 The supplied README previously reported backend endpoint checks and a successful Vite build. Those are historical claims from the supplied project documentation, not tests independently re-executed during this packaging step.
 
+During this repository preparation, `node --check` passed for all five backend JavaScript files, and both frontend and backend `package.json` files parsed as valid JSON. A fresh frontend production build was **not** verified: the preinstalled dependencies copied from the ZIP lacked Rollup's Linux optional binary (`@rollup/rollup-linux-x64-gnu`). Run `npm install` in `frontend/` on your machine, then run `npm run build` to verify with locally resolved dependencies.
+
 ## Screenshots / demonstration
 
 Add genuine screenshots captured from the running application to `screenshots/` and embed them here. Suggested captures:
